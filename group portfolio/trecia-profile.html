@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trecia Mae B. Tobias - Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* Custom gradient for profile background */
+        .profile-bg {
+            --tw-cyan-200: #a5f3fc;
+            --tw-cyan-100: #cffafe;
+            background: linear-gradient(135deg, var(--tw-color-cyan-200), var(--tw-color-cyan-100));
+        }
+        .dark .profile-bg {
+            --tw-teal-900: #0f766e;
+            --tw-gray-800: #1f2937;
+            background: linear-gradient(135deg, var(--tw-color-teal-900), var(--tw-color-gray-800));
+        }
+
+        .back-link {
+            transition: all 0.2s ease-in-out;
+            text-decoration: none;
+        }
+        .back-link:hover {
+            transform: translateX(-4px);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-light': '#06b6d4', // cyan-500
+                        'primary-dark': '#0d9488', // teal-600
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-blue-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-500">
+
+    <header class="p-4 flex justify-between items-center sticky top-0 bg-blue-50 dark:bg-gray-900 z-10 shadow-md dark:shadow-gray-700/50">
+        <a href="Main website.html" class="back-link text-lg font-bold text-cyan-600 dark:text-teal-400 hover:text-cyan-700 dark:hover:text-teal-300 transition-colors flex items-center gap-1">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+            Back to Portfolio
+        </a>
+        <div class="flex items-center gap-4">
+            <h1 class="text-xl font-extrabold text-gray-800 dark:text-gray-200">Member Profile 🧑‍💻</h1>
+            <!-- Dark mode toggle button -->
+            <button id="dark-toggle" class="ml-4 rounded-full p-2 bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition">
+                <svg id="sun-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 block dark:hidden text-yellow-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v2m0 14v2m9-9h-2M5 12H3m15.364-6.364l-1.414 1.414M6.343 17.657l-1.414 1.414m12.728 0l-1.414-1.414M6.343 6.343L4.929 4.929M12 8a4 4 0 100 8 4 4 0 000-8z" />
+                </svg>
+                <svg id="moon-icon" xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 hidden dark:block text-teal-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12.79A9 9 0 1111.21 3a7 7 0 109.79 9.79z" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 sm:p-8">
+        <section class="max-w-4xl mx-auto bg-white dark:bg-gray-800 p-6 sm:p-10 rounded-3xl shadow-2xl dark:shadow-teal-900/50">
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-10">
+                
+                <div class="flex-shrink-0 w-52 h-52 text-center relative p-2 rounded-full profile-bg shadow-inner dark:shadow-none">
+                    <img src="tobias.jfif" alt="Trecia Mae B. Tobias" 
+                         class="w-full h-full object-cover rounded-full border-4 border-white dark:border-gray-800 shadow-xl transition-all duration-300 hover:scale-[1.02] hover:shadow-cyan-400/50 dark:hover:shadow-teal-400/50">
+                    
+                    <div class="absolute -bottom-3 left-1/2 transform -translate-x-1/2 px-4 py-1 bg-cyan-600 dark:bg-teal-600 text-white font-bold text-sm rounded-full shadow-lg border-2 border-white dark:border-gray-800">
+                        UI/UX Designer
+                    </div>
+                </div>
+                
+                <div class="flex-grow pt-4">
+                    <h2 class="text-4xl font-extrabold text-cyan-800 dark:text-teal-200 mb-1">TRECIA MAE B. TOBIAS</h2>
+
+                    <div class="space-y-6">
+                        
+                        <h3 class="text-2xl font-bold border-b-2 pb-2 border-cyan-400 dark:border-teal-600 text-cyan-700 dark:text-teal-300 flex items-center gap-2">
+                            <span class="text-cyan-600 dark:text-teal-400">📝</span> About Me
+                        </h3>
+                        <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                            I'm Trecia Mae B. Tobias I live in Balungao, Pangasinan I am 19 years old. My hobbies are singing and listening to music I also love reading books and watching k-dramas. I also love to travel and taking pictures of scenario's. I studied jhs and shs in San Aurelio National High School.
+                        </p>
+
+                        <h3 class="text-2xl font-bold border-b-2 pb-2 border-cyan-400 dark:border-teal-600 text-cyan-700 dark:text-teal-300 flex items-center gap-2">
+                            <span class="text-cyan-600 dark:text-teal-400">✨</span> Skills & Expertise
+                        </h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-cyan-100 text-cyan-800 text-sm font-medium px-4 py-2 rounded-full shadow-md dark:bg-teal-800 dark:text-teal-300 hover:bg-cyan-200 dark:hover:bg-teal-700 transition transform hover:scale-[1.05] cursor-default">Basic knowledge of HTML</span>
+                            <span class="bg-cyan-100 text-cyan-800 text-sm font-medium px-4 py-2 rounded-full shadow-md dark:bg-teal-800 dark:text-teal-300 hover:bg-cyan-200 dark:hover:bg-teal-700 transition transform hover:scale-[1.05] cursor-default">Time Management</span>
+                            <span class="bg-cyan-100 text-cyan-800 text-sm font-medium px-4 py-2 rounded-full shadow-md dark:bg-teal-800 dark:text-teal-300 hover:bg-cyan-200 dark:hover:bg-teal-700 transition transform hover:scale-[1.05] cursor-default">Good Listener</span>
+                            <span class="bg-cyan-100 text-cyan-800 text-sm font-medium px-4 py-2 rounded-full shadow-md dark:bg-teal-800 dark:text-teal-300 hover:bg-cyan-200 dark:hover:bg-teal-700 transition transform hover:scale-[1.05] cursor-default">Video editing</span>
+                            <span class="bg-cyan-100 text-cyan-800 text-sm font-medium px-4 py-2 rounded-full shadow-md dark:bg-teal-800 dark:text-teal-300 hover:bg-cyan-200 dark:hover:bg-teal-700 transition transform hover:scale-[1.05] cursor-default">Team Leadership</span>
+                        </div>
+
+                        <h3 class="text-2xl font-bold border-b-2 pb-2 border-cyan-400 dark:border-teal-600 text-cyan-700 dark:text-teal-300 flex items-center gap-2">
+                            <span class="text-cyan-600 dark:text-teal-400">✉️</span> Contact
+                        </h3>
+                        <div class="flex flex-col space-y-2 text-md">
+                            <div class="flex items-center gap-3">
+                                <span class="text-gray-500 dark:text-gray-400 font-semibold w-24">Email:</span>
+                                <a href="mailto:treciatobias308@gmail.com" class="text-cyan-600 dark:text-teal-400 hover:underline hover:text-cyan-700 dark:hover:text-teal-300 transition">
+                                    treciatobias308@gmail.com
+                                </a>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-gray-500 dark:text-gray-400 font-semibold w-24">Facebook:</span>
+                                <a href="https://web.facebook.com/trecia.tobias/" target="_blank" class="text-cyan-600 dark:text-teal-400 hover:underline hover:text-cyan-700 dark:hover:text-teal-300 transition">
+                                    Trecia Tobias
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-10 text-center">
+                <a href="trecia-detailed-portfolio.html" 
+                   class="inline-flex items-center justify-center px-8 py-3 text-lg font-bold text-white bg-cyan-600 rounded-full shadow-xl shadow-cyan-500/50 hover:bg-cyan-700 dark:bg-teal-600 dark:shadow-teal-500/50 dark:hover:bg-teal-700 transition transform hover:scale-[1.02] duration-300 uppercase tracking-wider">
+                    <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-3-3v6m-7 4h14a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    More Information
+                </a>
+            </div>
+            
+        </section>
+    </main>
+
+    <script>
+        // Dark Mode Script: Apply user/theme preference on load
+        const currentTheme = localStorage.getItem('theme');
+        if (currentTheme === 'dark' || (!currentTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+
+        // Toggle dark mode
+        const darkToggle = document.getElementById('dark-toggle');
+        darkToggle.addEventListener('click', function() {
+            document.documentElement.classList.toggle('dark');
+            let theme = 'light';
+            if (document.documentElement.classList.contains('dark')) {
+                theme = 'dark';
+            }
+            localStorage.setItem('theme', theme);
+        });
+    </script>
+</body>
+</html>

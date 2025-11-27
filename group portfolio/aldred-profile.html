@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aldred M. Alcaide - Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        /* Custom gradient for profile background */
+        .profile-bg {
+            --tw-cyan-200: #a5f3fc;
+            --tw-cyan-100: #cffafe;
+            background: linear-gradient(135deg, var(--tw-cyan-200), var(--tw-cyan-100));
+        }
+        .dark .profile-bg {
+            --tw-teal-900: #0f766e;
+            --tw-gray-800: #1f2937;
+            background: linear-gradient(135deg, var(--tw-teal-900), var(--tw-gray-800));
+        }
+
+        .back-link {
+            transition: all 0.2s ease-in-out;
+            text-decoration: none;
+        }
+        .back-link:hover {
+            transform: translateX(-4px);
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-light': '#06b6d4', // cyan-500
+                        'primary-dark': '#0d9488', // teal-600
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="min-h-screen bg-blue-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-500">
+
+    <header class="p-4 flex justify-between items-center sticky top-0 bg-blue-50 dark:bg-gray-900 z-10 shadow-md dark:shadow-gray-700/50">
+        <a href="Main website.html" class="back-link text-lg font-bold text-cyan-600 dark:text-teal-400 hover:text-cyan-700 dark:hover:text-teal-300 transition-colors flex items-center gap-1">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+            Back to Portfolio
+        </a>
+        <h1 class="text-xl font-extrabold text-gray-800 dark:text-gray-200">Member Profile 🧑‍💻</h1>
+        <!-- Dark Mode Toggle Button -->
+        <button id="darkModeToggle" aria-label="Toggle dark mode"
+            class="ml-4 px-3 py-2 rounded-full bg-cyan-600 dark:bg-teal-700 text-white flex items-center gap-2 font-semibold shadow-md hover:bg-cyan-700 dark:hover:bg-teal-800 transition transform hover:scale-[1.08]">
+            <svg class="w-6 h-6" id="themeIcon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path id="themePath" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M12 3v1m0 16v1m8.485-8.485l-.707.707M5.222 18.778l-.707-.707M21 12h-1M4 12H3m16.778-6.778l-.707-.707M6.343 6.343l-.707.707" />
+            </svg>
+            <span class="hidden sm:inline" id="modeText">Dark Mode</span>
+        </button>
+    </header>
+
+    <main class="container mx-auto p-4 sm:p-8">
+        <section class="max-w-4xl mx-auto bg-white dark:bg-gray-800 p-6 sm:p-10 rounded-3xl shadow-2xl dark:shadow-teal-900/50">
+            <div class="flex flex-col md:flex-row items-center md:items-start gap-10">
+                
+                <div class="flex-shrink-0 w-52 h-52 text-center relative p-2 rounded-full profile-bg shadow-inner dark:shadow-none">
+                    <img src="aldred.jpg" alt="Aldred M. Alcaide" 
+                         class="w-full h-full object-cover rounded-full border-4 border-white dark:border-gray-800 shadow-xl transition-all duration-300 hover:scale-[1.02] hover:shadow-cyan-400/50 dark:hover:shadow-teal-400/50">
+                    
+                    <div class="absolute -bottom-3 left-1/2 transform -translate-x-1/2 px-4 py-1 bg-cyan-600 dark:bg-teal-600 text-white font-bold text-sm rounded-full shadow-lg border-2 border-white dark:border-gray-800">
+                        Front-end Developer
+                    </div>
+                </div>
+                
+                <div class="flex-grow pt-4">
+                    <h2 class="text-4xl font-extrabold text-cyan-800 dark:text-teal-200 mb-1">ALDRED M. ALCAIDE</h2>
+
+
+                    <div class="space-y-6">
+                        
+                        <h3 class="text-2xl font-bold border-b-2 pb-2 border-cyan-400 dark:border-teal-600 text-cyan-700 dark:text-teal-300 flex items-center gap-2">
+                            <span class="text-cyan-600 dark:text-teal-400">📝</span> About Me
+                        </h3>
+                        <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                            I'm Aldred M. Alcaide I live in Rosario Pozurrobio Pangasinan I'm 18 years old. BSIT student in University of Eastern Pangasinan and My Hobbies is creating songs, poem, palying guitar, and playing online games and more I don't like to eat Bitter Gourd/Bitter Melon and I love hanging out with my family and friends. I want someday to be a College Graduate and to have a successful future for my family specially for my parents as pay for all the love, believes and supports.
+                        </p>
+
+                        <h3 class="text-2xl font-bold border-b-2 pb-2 border-cyan-400 dark:border-teal-600 text-cyan-700 dark:text-teal-300 flex items-center gap-2">
+                            <span class="text-cyan-600 dark:text-teal-400">✨</span> Skills & Expertise
+                        </h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-cyan-100 text-cyan-800 text-sm font-medium px-4 py-2 rounded-full shadow-md dark:bg-teal-800 dark:text-teal-300 hover:bg-cyan-200 dark:hover:bg-teal-700 transition transform hover:scale-[1.05] cursor-default">Basic knowledge of HTML</span>
+                            <span class="bg-cyan-100 text-cyan-800 text-sm font-medium px-4 py-2 rounded-full shadow-md dark:bg-teal-800 dark:text-teal-300 hover:bg-cyan-200 dark:hover:bg-teal-700 transition transform hover:scale-[1.05] cursor-default">Time Management</span>
+                            <span class="bg-cyan-100 text-cyan-800 text-sm font-medium px-4 py-2 rounded-full shadow-md dark:bg-teal-800 dark:text-teal-300 hover:bg-cyan-200 dark:hover:bg-teal-700 transition transform hover:scale-[1.05] cursor-default">Good Listener</span>
+                            <span class="bg-cyan-100 text-cyan-800 text-sm font-medium px-4 py-2 rounded-full shadow-md dark:bg-teal-800 dark:text-teal-300 hover:bg-cyan-200 dark:hover:bg-teal-700 transition transform hover:scale-[1.05] cursor-default">Video editing</span>
+                        </div>
+
+                        <h3 class="text-2xl font-bold border-b-2 pb-2 border-cyan-400 dark:border-teal-600 text-cyan-700 dark:text-teal-300 flex items-center gap-2">
+                            <span class="text-cyan-600 dark:text-teal-400">✉️</span> Contact
+                        </h3>
+                        <div class="flex flex-col space-y-2 text-md">
+                            <div class="flex items-center gap-3">
+                                <span class="text-gray-500 dark:text-gray-400 font-semibold w-24">Email:</span>
+                                <a href="mailto:aldredalcaide3@gmail.com" class="text-cyan-600 dark:text-teal-400 hover:underline hover:text-cyan-700 dark:hover:text-teal-300 transition">
+                                    aldredalcaide3@gmail.com
+                                </a>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <span class="text-gray-500 dark:text-gray-400 font-semibold w-24">Facebook:</span>
+                                <a href="https://www.facebook.com/aldred.alcaide.3/posts" target="_blank" class="text-cyan-600 dark:text-teal-400 hover:underline hover:text-cyan-700 dark:hover:text-teal-300 transition">
+                                    Aldred Alcaide
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pt-10 text-center">
+                <a href="aldred-detailed-portfolio.html" 
+                   class="inline-flex items-center justify-center px-8 py-3 text-lg font-bold text-white bg-cyan-600 rounded-full shadow-xl shadow-cyan-500/50 hover:bg-cyan-700 dark:bg-teal-600 dark:shadow-teal-500/50 dark:hover:bg-teal-700 transition transform hover:scale-[1.02] duration-300 uppercase tracking-wider">
+                    <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-3-3v6m-7 4h14a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    More Information
+                </a>
+            </div>
+            
+        </section>
+    </main>
+
+    <script>
+        // Dark Mode Script
+        function setTheme(theme) {
+            if (theme === 'dark') {
+                document.documentElement.classList.add('dark');
+                localStorage.setItem('theme', 'dark');
+                document.getElementById('modeText').textContent = 'Light Mode';
+                document.getElementById('themeIcon').innerHTML =
+                  `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12.79A9 9 0 1111.21 3a7 7 0 009.79 9.79z" />`; // moon icon
+            } else {
+                document.documentElement.classList.remove('dark');
+                localStorage.setItem('theme', 'light');
+                document.getElementById('modeText').textContent = 'Dark Mode';
+                document.getElementById('themeIcon').innerHTML =
+                  `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m8.485-8.485l-.707.707M5.222 18.778l-.707-.707M21 12h-1M4 12H3m16.778-6.778l-.707-.707M6.343 6.343l-.707.707" />`; // sun icon
+            }
+        }
+
+        // Initialize theme
+        const currentTheme = localStorage.getItem('theme');
+        if (currentTheme === 'dark' || (!currentTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            setTheme('dark');
+        } else {
+            setTheme('light');
+        }
+
+        document.getElementById('darkModeToggle').addEventListener('click', () => {
+            if (document.documentElement.classList.contains('dark')) {
+                setTheme('light');
+            } else {
+                setTheme('dark');
+            }
+        });
+    </script>
+</body>
+</html>

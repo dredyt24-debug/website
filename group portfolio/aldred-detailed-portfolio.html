@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aldred M. Alcaide - Portfolio</title>
+    <meta name="viewport" content="width=900">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background: #f8f5ff;
+            font-family: 'Poppins', Arial, sans-serif;
+            margin: 0;
+        }
+        .container {
+            width: 900px;
+            margin: 45px auto;
+            background: #fff;
+            border-radius: 14px;
+            box-shadow: 0 8px 36px rgba(88, 35, 193, 0.16);
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+        .header {
+            display: flex;
+            align-items: center;
+            background: linear-gradient(90deg, #cba3fa 60%, #a18ff5 100%);
+            padding: 38px 56px 32px 34px;
+            border-radius: 0 0 42px 0;
+            position: relative;
+        }
+        /* Back button styles */
+        .back-button-container {
+            position: absolute;
+            top: 28px;
+            right: 54px;
+            z-index: 10;
+        }
+        .back-button {
+            background-color: #6941c6;
+            color: #fff;
+            border: none;
+            padding: 13px 27px;
+            font-size: 15px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+            letter-spacing: 0.7px;
+            box-shadow: 0 2px 9px rgba(105, 65, 198, 0.12);
+            transition: background 0.2s, color 0.2s;
+        }
+        .back-button:hover {
+            background: #3f1e7a;
+            color: #fff3e5;
+        }
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #fff;
+            background: #fff;
+            margin-right: 34px;
+            margin-left: 6px;
+            box-shadow: 0 4px 25px rgba(88, 35, 193, 0.12);
+        }
+        .header-title {
+            font-size: 2.15rem;
+            font-weight: 600;
+            color: #3f1e7a;
+            letter-spacing: 1.7px;
+            text-shadow: 1px 1px 0px #d7bcf9;
+        }
+        .main {
+            display: flex;
+            padding: 0;
+            margin-top: 6px;
+        }
+        .left-panel {
+            width: 324px;
+            background: linear-gradient(135deg, #e6d5ff 40%, #e5e9fa 100%);
+            padding: 32px 30px 32px 30px;
+            border-radius: 0 0 0 14px;
+            display: flex;
+            flex-direction: column;
+        }
+        .left-panel section {
+            margin-bottom: 26px;
+        }
+        .contact-list {
+            margin-bottom: 24px;
+            font-size: 15px;
+            color: #5d4687;
+        }
+        .contact-item {
+            margin-bottom: 7px;
+            display: flex;
+            align-items: center;
+        }
+        .contact-icon {
+            font-size: 18px;
+            margin-right: 10px;
+            color: #9c73ea;
+        }
+        .section-title {
+            font-weight: 600;
+            margin-bottom: 5px;
+            font-size: 16.5px;
+            letter-spacing: 1px;
+            color: #5d4687;
+        }
+        .bordered {
+            border-bottom: 1.5px solid #bfaede;
+            margin-bottom: 15px;
+            font-size: 15px;
+        }
+        .edu-type {
+            font-weight: 600;
+            font-size: 15px;
+            margin-top: 13px;
+            color: #754eb5;
+        }
+        .edu-school {
+            font-size: 15px;
+            margin-left: 4px;
+            margin-bottom: 3px;
+            color: #54516a;
+        }
+        .skills-list {
+            list-style: disc;
+            margin-left: 15px;
+            margin-top: 8px;
+            font-size: 15px;
+            color: #4c396e;
+        }
+        .lang-list {
+            list-style: disc;
+            margin-left: 15px;
+            margin-top: 7px;
+            font-size: 15px;
+            color: #7952c7;
+        }
+        .right-panel {
+            flex: 1;
+            padding: 32px 46px 28px 38px;
+            background: #fff;
+        }
+        .right-panel .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #7952c7;
+        }
+        .about-me-txt {
+            font-size: 15px;
+            color: #474e57;
+            margin-bottom: 18px;
+            margin-left: 2px;
+            margin-top: 8px;
+        }
+        .divider {
+            border-bottom: 1.2px solid #d5c8f1;
+            margin: 11px 0 20px 0;
+        }
+        .info-label {
+            font-weight: 600;
+            color: #7952c7;
+            font-size: 16.3px;
+            margin-bottom: 5px;
+            margin-top: 17px;
+        }
+        .info-details {
+            font-size: 15px;
+            color: #474e57;
+            margin-bottom: 14px;
+            margin-left: 6px;
+        }
+        .ref-label {
+            font-weight: 600;
+            color: #7952c7;
+            font-size: 16.3px;
+            margin-bottom: 8px;
+            margin-top: 28px;
+        }
+        .ref-details {
+            font-size: 15px;
+            color: #474e57;
+            margin-bottom: 8px;
+            margin-left: 6px;
+        }
+        .ref-details span {
+            font-weight: 600;
+            color: #6941c6;
+        }
+        .ref-details .ref-contact {
+            margin-left: 2px;
+            display: block;
+            font-weight: 400;
+            color: #474e57;
+        }
+        @media (max-width: 960px) {
+            .container {width: 98vw; min-width: 300px;}
+            .header, .main, .right-panel, .left-panel {padding: 15px;}
+            .back-button-container { right: 15px; }
+        }
+        @media (max-width: 700px) {
+            .main {flex-direction: column;}
+            .left-panel {width: 100%; border-radius: 0;}
+            .right-panel {padding: 20px;}
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="back-button-container">
+                <button class="back-button" onclick="window.location.href='aldred-profile.html'">Back to Aldred's Portfolio</button>
+            </div>
+            <img src="aldred.jpg" alt="Profile Picture" class="profile-img">
+            <div class="header-title">ALDRED M. ALCAIDE</div>
+        </div>
+        <div class="main">
+            <div class="left-panel">
+                <section>
+                    <div class="contact-list">
+                        <div class="contact-item"><span class="contact-icon">📞</span> 09127926707</div>
+                        <div class="contact-item"><span class="contact-icon">✉️</span> aldredalcaide3@gmail.com</div>
+                        <div class="contact-item"><span class="contact-icon">📍</span> Rosario, Pozurrubio, Pangasinan</div>
+                    </div>
+                </section>
+                <section>
+                    <div class="section-title bordered">EDUCATION</div>
+                    <div class="edu-type">HIGH SCHOOL</div>
+                    <div class="edu-school">Rosario National High School</div>
+                    <div class="edu-type">SENIOR HIGH SCHOOL</div>
+                    <div class="edu-school">Benigno V. Aldana National High School</div>
+                    <div class="edu-type">COLLEGE</div>
+                    <div class="edu-school">University of Eastern Pangasinan</div>
+                </section>
+                <section>
+                    <div class="section-title bordered">SKILLS</div>
+                    <ul class="skills-list">
+                        <li>Basic knowledge of HTML</li>
+                        <li>Time Management</li>
+                        <li>Good Listener</li>
+                        <li>Video editing</li>
+                    </ul>
+                </section>
+                <section>
+                    <div class="section-title bordered">LANGUAGE</div>
+                    <ul class="lang-list">
+                        <li>English</li>
+                        <li>Tagalog</li>
+                        <li>Ilocano</li>
+                    </ul>
+                </section>
+            </div>
+            <div class="right-panel">
+                <div class="section-title">About Me</div>
+                <div class="divider"></div>
+                <div class="about-me-txt">
+                   I'm Aldred M. Alcaide I live in Rosario Pozurrobio Pangasinan I'm 18 years old. BSIT student in University of Eastern Pangasinan and My Hobbies is creating songs, poem, palying guitar, and playing online games and more I don't like to eat Bitter Gourd/Bitter Melon and I love hanging out with my family and friends. I want someday to be a College Graduate and to have a successful future for my family specially for my parents as pay for all the love, believes and supports.
+                </div>
+                <div class="section-title info-label">PERSONAL INFORMATION</div>
+                <div class="divider"></div>
+                <div class="info-details">
+                    Birthdate: September 19, 2006<br>
+                    Birthplace: Rosario, Pozurrubio, Pangasinan<br>
+                    Religion: Roman Catholic<br>
+                    Status: Single
+                </div>
+                <div class="section-title ref-label">REFERENCES</div>
+                <div class="divider"></div>
+                <div class="ref-details">
+                    <span>Name:</span> Edilberto S. Alcaide<br>
+                    <span>Phone:</span> 09470111107<br>
+                    <span>Address:</span> Rosario, Pozurrubio, Pangasinan
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

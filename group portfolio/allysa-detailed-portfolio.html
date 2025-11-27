@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALLYSA JORIENE L. TOMACDER - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            display: flex;
+            min-height: 100vh;
+            background-color: #f5f5f5;
+        }
+
+        /* Left Sidebar */
+        .sidebar {
+            background-color: #2f2f2f;
+            color: white;
+            width: 30%;
+            padding: 40px 20px;
+        }
+
+        .sidebar img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto 20px;
+        }
+
+        .sidebar h2 {
+            text-align: center;
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .sidebar h4 {
+            text-align: center;
+            color: #c0c0c0;
+            margin-bottom: 30px;
+        }
+
+        .sidebar section {
+            margin-bottom: 25px;
+        }
+
+        .sidebar h3 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+            border-bottom: 1px solid white;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .sidebar ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .sidebar ul li {
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .sidebar .contact p {
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+
+        /* Main Content */
+        .main-content {
+            width: 70%;
+            background-color: white;
+            padding: 40px 50px;
+            position: relative;
+        }
+
+        .main-content h1 {
+            font-size: 28px;
+            color: #2f2f2f;
+        }
+
+        .main-content h2 {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-size: 16px;
+            color: #2f2f2f;
+            margin: 25px 0 10px;
+            border-bottom: 2px solid #2f2f2f;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        .about p {
+            line-height: 1.7;
+            font-size: 14px;
+            color: #444;
+        }
+
+        .personal-info p {
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #333;
+        }
+
+        .references p {
+            font-size: 14px;
+            margin-bottom: 6px;
+            color: #333;
+        }
+
+        /* Language Bars */
+        .language-bar {
+            background-color: #444;
+            border-radius: 10px;
+            height: 6px;
+            width: 100px;
+            margin-top: 5px;
+            position: relative;
+        }
+
+        .language-fill {
+            background-color: #f3c623;
+            height: 6px;
+            border-radius: 10px;
+        }
+
+        /* Top right button styles */
+        .back-button-container {
+            position: absolute;
+            top: 20px;
+            right: 50px;
+            z-index: 2;
+        }
+        .back-button {
+            background-color: #f3c623;
+            color: #2f2f2f;
+            border: none;
+            padding: 12px 24px;
+            font-size: 15px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background 0.25s, color 0.25s;
+            box-shadow: 0 2px 8px rgba(47, 47, 47, 0.07);
+        }
+        .back-button:hover {
+            background-color: #2f2f2f;
+            color: #f3c623;
+        }
+    </style>
+</head>
+<body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <img src="tomacder.jfif" alt="Profile Picture">
+        <h2>ALLYSA JORIENE L. TOMACDER</h2>
+        <h4>Information Technology</h4>
+
+        <section class="contact">
+            <h3>CONTACT</h3>
+            <p>📞 09639669986</p>
+            <p>📧 jorieneallysatomacder@gmail.com</p>
+            <p>📍 117 Lipit Sur Manaoag Pangasinan</p>
+        </section>
+
+        <section class="education">
+            <h3>EDUCATION</h3>
+            <ul>
+                <li><b>High School:</b><br> Manaoag Senior High School</li>
+                <li><b>College:</b><br> University of Eastern Pangasinan</li>
+            </ul>
+        </section>
+
+        <section class="skills">
+            <h3>SKILLS</h3>
+            <ul>
+                <li>Basic knowledge of HTML</li>
+                <li>Time Management</li>
+                <li>Good Listener</li>
+            </ul>
+        </section>
+
+        <section class="language">
+            <h3>LANGUAGE</h3>
+            <p>English</p>
+            <div class="language-bar"><div class="language-fill" style="width:70%;"></div></div>
+            <p>Tagalog</p>
+            <div class="language-bar"><div class="language-fill" style="width:90%;"></div></div>
+            <p>Ilocano</p>
+            <div class="language-bar"><div class="language-fill" style="width:80%;"></div></div>
+        </section>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="back-button-container">
+            <button class="back-button" onclick="window.location.href='allysa-profile.html'">Back to Allysa's Portfolio</button>
+        </div>
+        <h1>ALLYSA JORIENE L. TOMACDER</h1>
+        <h2>Information Technology</h2>
+
+        <section class="about">
+            <h3 class="section-title">ABOUT ME</h3>
+            <p>
+                I am Allysa Joriene L. Tomacder, and I’m 20 years old. My hobbies are reading books and cooking. My favorite color is pink because I’m girly, and my favorite pet is a cat because I enjoy playing with them.
+
+            </p>
+        </section>
+
+        <section class="personal-info">
+            <h3 class="section-title">PERSONAL INFORMATION</h3>
+            <p><b>Age:</b> 19</p>
+            <p><b>Date of Birth:</b> January 04, 2005</p>
+            <p><b>Place of Birth:</b> Rosario, Pozurrubio, Pangasinan</p>
+            <p><b>Religion:</b> Iglesia Ni Cristo</p>
+            <p><b>Civil Status:</b> Single</p>
+        </section>
+
+        <section class="references">
+            <h3 class="section-title">REFERENCES</h3>
+            <p><b>Name:</b> Jomar A. Tomacder</p>
+            <p><b>Address:</b> 117 Lipit Sur Manaoag Pangasinan</p>
+            <p><b>Phone:</b> 09639669986</p>
+        </section>
+    </div>
+</body>
+</html>
